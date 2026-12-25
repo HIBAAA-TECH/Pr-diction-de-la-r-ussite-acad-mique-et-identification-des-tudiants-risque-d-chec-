@@ -1,0 +1,710 @@
+{
+  "dataset": {
+    "lignes": 649,
+    "echecs": 100,
+    "train": 519,
+    "test": 130,
+    "echecs_train": 80,
+    "echecs_test": 20
+  },
+  "nettoyage": {
+    "lignes_avant": 649,
+    "lignes_apres": 649,
+    "doublons_supprimes": 0,
+    "textes_harmonises": 0,
+    "valeurs_hors_domaine": 0,
+    "valeurs_manquantes": 0
+  },
+  "imputation": {
+    "erreurs": [
+      {
+        "Variable": "age",
+        "Moyenne": 1.240183883471292,
+        "Médiane": 1.221158495108411,
+        "Valeur fréquente": 1.5446568914424659,
+        "KNN (10 voisins)": 1.328698083272204
+      },
+      {
+        "Variable": "studytime",
+        "Moyenne": 0.8629187962697988,
+        "Médiane": 0.8631906158060839,
+        "Valeur fréquente": 0.8631906158060839,
+        "KNN (10 voisins)": 0.8570354741325289
+      },
+      {
+        "Variable": "absences",
+        "Moyenne": 3.6449363389665597,
+        "Médiane": 4.055980817528217,
+        "Valeur fréquente": 5.252450408534825,
+        "KNN (10 voisins)": 4.110460114505575
+      },
+      {
+        "Variable": "G1",
+        "Moyenne": 3.080546226022376,
+        "Médiane": 3.1248529377161,
+        "Valeur fréquente": 3.4442336009683223,
+        "KNN (10 voisins)": 2.563468850799558
+      }
+    ],
+    "suppression": {
+      "lignes_total": 649,
+      "lignes_conservees": 384,
+      "part_perdue": 0.40832049306625573
+    }
+  },
+  "normalisation": [
+    {
+      "modele": "Arbre de décision",
+      "variante": "Aucune",
+      "f2": 0.6006768903626356,
+      "recall": 0.6041666666666666,
+      "precision": 0.6095055125971132,
+      "accuracy": 0.8753298481453822,
+      "f2_std": 0.11603909195298126
+    },
+    {
+      "modele": "Arbre de décision",
+      "variante": "Min-max",
+      "f2": 0.6012043165229731,
+      "recall": 0.6041666666666666,
+      "precision": 0.6122832903748908,
+      "accuracy": 0.8759708737864078,
+      "f2_std": 0.11616635763801827
+    },
+    {
+      "modele": "Arbre de décision",
+      "variante": "Z-score",
+      "f2": 0.6046944676034857,
+      "recall": 0.6083333333333333,
+      "precision": 0.613862237743312,
+      "accuracy": 0.8766118994274333,
+      "f2_std": 0.11693405116889873
+    },
+    {
+      "modele": "Random Forest",
+      "variante": "Aucune",
+      "f2": 0.593499079829771,
+      "recall": 0.5625,
+      "precision": 0.8257118807118807,
+      "accuracy": 0.9120238984316654,
+      "f2_std": 0.13234961085841518
+    },
+    {
+      "modele": "Random Forest",
+      "variante": "Min-max",
+      "f2": 0.5904228486996137,
+      "recall": 0.5583333333333333,
+      "precision": 0.8270564185270068,
+      "accuracy": 0.9120238984316654,
+      "f2_std": 0.1308672888377725
+    },
+    {
+      "modele": "Random Forest",
+      "variante": "Z-score",
+      "f2": 0.5909633958084106,
+      "recall": 0.5583333333333333,
+      "precision": 0.8332942982942985,
+      "accuracy": 0.9126773711725169,
+      "f2_std": 0.1329140312838933
+    },
+    {
+      "modele": "KNN",
+      "variante": "Aucune",
+      "f2": 0.44989441799057234,
+      "recall": 0.4083333333333333,
+      "precision": 0.7967316017316018,
+      "accuracy": 0.8914986308190191,
+      "f2_std": 0.10477781782192128
+    },
+    {
+      "modele": "KNN",
+      "variante": "Min-max",
+      "f2": 0.11386907235859406,
+      "recall": 0.09583333333333334,
+      "precision": 0.5566666666666666,
+      "accuracy": 0.8477719691311923,
+      "f2_std": 0.07942542942902193
+    },
+    {
+      "modele": "KNN",
+      "variante": "Z-score",
+      "f2": 0.32907613856956164,
+      "recall": 0.29583333333333334,
+      "precision": 0.6317580567580567,
+      "accuracy": 0.8631814787154594,
+      "f2_std": 0.0782716286065768
+    },
+    {
+      "modele": "Régression logistique",
+      "variante": "Aucune",
+      "f2": 0.6436555276431266,
+      "recall": 0.6333333333333333,
+      "precision": 0.702834436805025,
+      "accuracy": 0.900429424943988,
+      "f2_std": 0.07698429090283641
+    },
+    {
+      "modele": "Régression logistique",
+      "variante": "Min-max",
+      "f2": 0.377521799181397,
+      "recall": 0.3458333333333333,
+      "precision": 0.6431072631072631,
+      "accuracy": 0.8683408015932289,
+      "f2_std": 0.10201943480361642
+    },
+    {
+      "modele": "Régression logistique",
+      "variante": "Z-score",
+      "f2": 0.6254567466918951,
+      "recall": 0.6083333333333333,
+      "precision": 0.7198405516052574,
+      "accuracy": 0.901723923325865,
+      "f2_std": 0.08863668892586427
+    }
+  ],
+  "reequilibrage": [
+    {
+      "modele": "Arbre de décision",
+      "variante": "Aucun",
+      "f2": 0.6046944676034857,
+      "recall": 0.6083333333333333,
+      "precision": 0.613862237743312,
+      "accuracy": 0.8766118994274333,
+      "f2_std": 0.11693405116889873
+    },
+    {
+      "modele": "Arbre de décision",
+      "variante": "Pondération",
+      "f2": 0.5980979634990414,
+      "recall": 0.6,
+      "precision": 0.6139375682796735,
+      "accuracy": 0.8779997510580035,
+      "f2_std": 0.12081387534656143
+    },
+    {
+      "modele": "Arbre de décision",
+      "variante": "Sur-échantillonnage",
+      "f2": 0.6262042640302204,
+      "recall": 0.625,
+      "precision": 0.6482193606187413,
+      "accuracy": 0.8882623848643266,
+      "f2_std": 0.10016060049769379
+    },
+    {
+      "modele": "Random Forest",
+      "variante": "Aucun",
+      "f2": 0.5909633958084106,
+      "recall": 0.5583333333333333,
+      "precision": 0.8332942982942985,
+      "accuracy": 0.9126773711725169,
+      "f2_std": 0.1329140312838933
+    },
+    {
+      "modele": "Random Forest",
+      "variante": "Pondération",
+      "f2": 0.7229795222537122,
+      "recall": 0.7458333333333333,
+      "precision": 0.6704391995410302,
+      "accuracy": 0.8985063480209111,
+      "f2_std": 0.08107422819437918
+    },
+    {
+      "modele": "Random Forest",
+      "variante": "Sur-échantillonnage",
+      "f2": 0.6675166237495067,
+      "recall": 0.6583333333333333,
+      "precision": 0.7457102162829714,
+      "accuracy": 0.9087814289270603,
+      "f2_std": 0.09231880804426498
+    },
+    {
+      "modele": "KNN",
+      "variante": "Aucun",
+      "f2": 0.32907613856956164,
+      "recall": 0.29583333333333334,
+      "precision": 0.6317580567580567,
+      "accuracy": 0.8631814787154594,
+      "f2_std": 0.0782716286065768
+    },
+    {
+      "modele": "KNN",
+      "variante": "Sur-échantillonnage",
+      "f2": 0.6031734037012622,
+      "recall": 0.6541666666666667,
+      "precision": 0.4675531677262441,
+      "accuracy": 0.8285411999004233,
+      "f2_std": 0.10316155434785612
+    },
+    {
+      "modele": "Régression logistique",
+      "variante": "Aucun",
+      "f2": 0.6254567466918951,
+      "recall": 0.6083333333333333,
+      "precision": 0.7198405516052574,
+      "accuracy": 0.901723923325865,
+      "f2_std": 0.08863668892586427
+    },
+    {
+      "modele": "Régression logistique",
+      "variante": "Pondération",
+      "f2": 0.7552188905492719,
+      "recall": 0.8208333333333333,
+      "precision": 0.583885224130006,
+      "accuracy": 0.8772840428180234,
+      "f2_std": 0.05509883885202638
+    },
+    {
+      "modele": "Régression logistique",
+      "variante": "Sur-échantillonnage",
+      "f2": 0.7121140082896755,
+      "recall": 0.7666666666666667,
+      "precision": 0.5681918806790164,
+      "accuracy": 0.8702389843166541,
+      "f2_std": 0.0763506480136489
+    }
+  ],
+  "reference_naive": {
+    "accuracy": 0.8461538461538461,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "f2": 0.0,
+    "confusion": [
+      [
+        0,
+        20
+      ],
+      [
+        0,
+        110
+      ]
+    ]
+  },
+  "regle_simple": {
+    "cv": {
+      "accuracy": 0.8882250435648494,
+      "precision": 0.6024232600464483,
+      "recall": 0.9,
+      "f1": 0.7166479514617383,
+      "f2": 0.8145934010629167
+    },
+    "test": {
+      "accuracy": 0.823076923076923,
+      "precision": 0.45714285714285713,
+      "recall": 0.8,
+      "f1": 0.5818181818181818,
+      "f2": 0.6956521739130435,
+      "confusion": [
+        [
+          16,
+          4
+        ],
+        [
+          19,
+          91
+        ]
+      ]
+    }
+  },
+  "modeles": {
+    "Arbre de décision": {
+      "params": {
+        "max_depth": 3,
+        "min_samples_leaf": 5
+      },
+      "f2_apres_reglage": 0.7929892065521861,
+      "threshold": 0.21,
+      "cv": {
+        "accuracy": 0.8367874035349764,
+        "precision": 0.5237236785195044,
+        "recall": 0.8791666666666667,
+        "f1": 0.6368231821787501,
+        "f2": 0.7549978046866048,
+        "roc_auc": 0.9321678530999652,
+        "pr_auc": 0.753826282454876
+      },
+      "cv_f2_std": 0.05238346258938219,
+      "test": {
+        "accuracy": 0.7923076923076923,
+        "precision": 0.4146341463414634,
+        "recall": 0.85,
+        "f1": 0.5573770491803278,
+        "f2": 0.7024793388429752,
+        "confusion": [
+          [
+            17,
+            3
+          ],
+          [
+            24,
+            86
+          ]
+        ],
+        "roc_auc": 0.9036363636363638,
+        "pr_auc": 0.5174192732648615
+      }
+    },
+    "Random Forest": {
+      "params": {
+        "max_depth": 4,
+        "min_samples_leaf": 10
+      },
+      "f2_apres_reglage": 0.8132918891843282,
+      "threshold": 0.12,
+      "cv": {
+        "accuracy": 0.8721496141399053,
+        "precision": 0.5673154001864646,
+        "recall": 0.8916666666666667,
+        "f1": 0.6867870628672855,
+        "f2": 0.793931050692216,
+        "roc_auc": 0.9461130703587599,
+        "pr_auc": 0.7340136916073944
+      },
+      "cv_f2_std": 0.04084089862459933,
+      "test": {
+        "accuracy": 0.7769230769230769,
+        "precision": 0.3953488372093023,
+        "recall": 0.85,
+        "f1": 0.5396825396825397,
+        "f2": 0.6910569105691057,
+        "confusion": [
+          [
+            17,
+            3
+          ],
+          [
+            26,
+            84
+          ]
+        ],
+        "roc_auc": 0.8122727272727273,
+        "pr_auc": 0.43000311145741915
+      }
+    },
+    "KNN": {
+      "params": {
+        "n_neighbors": 21,
+        "weights": "uniform"
+      },
+      "f2_apres_reglage": 0.6813496761812752,
+      "threshold": 0.23,
+      "cv": {
+        "accuracy": 0.7573313417973612,
+        "precision": 0.41700989080753104,
+        "recall": 0.8666666666666667,
+        "f1": 0.5341192033941508,
+        "f2": 0.683984951651713,
+        "roc_auc": 0.8927641174677813,
+        "pr_auc": 0.614261223039762
+      },
+      "cv_f2_std": 0.08345582786388986,
+      "test": {
+        "accuracy": 0.676923076923077,
+        "precision": 0.2962962962962963,
+        "recall": 0.8,
+        "f1": 0.43243243243243246,
+        "f2": 0.5970149253731343,
+        "confusion": [
+          [
+            16,
+            4
+          ],
+          [
+            38,
+            72
+          ]
+        ],
+        "roc_auc": 0.7602272727272728,
+        "pr_auc": 0.32047901679394525
+      }
+    },
+    "Régression logistique": {
+      "params": {
+        "alpha": 10
+      },
+      "f2_apres_reglage": 0.7933365822724718,
+      "threshold": 0.18,
+      "cv": {
+        "accuracy": 0.8541697784416231,
+        "precision": 0.5260164440599981,
+        "recall": 0.9375,
+        "f1": 0.6702262680941796,
+        "f2": 0.8065157249054106,
+        "roc_auc": 0.9463938958551028,
+        "pr_auc": 0.7511147352878438
+      },
+      "cv_f2_std": 0.05056337915332735,
+      "test": {
+        "accuracy": 0.7923076923076923,
+        "precision": 0.4146341463414634,
+        "recall": 0.85,
+        "f1": 0.5573770491803278,
+        "f2": 0.7024793388429752,
+        "confusion": [
+          [
+            17,
+            3
+          ],
+          [
+            24,
+            86
+          ]
+        ],
+        "roc_auc": 0.874090909090909,
+        "pr_auc": 0.5335550506862792
+      }
+    }
+  },
+  "meilleur": "Régression logistique",
+  "recall_test_ic95": [
+    0.6395767041130426,
+    0.9476322080405041
+  ],
+  "scenarios": [
+    {
+      "scenario": "Début d'année (sans note)",
+      "accuracy": 0.7816529748568583,
+      "precision": 0.39637224252720027,
+      "recall": 0.725,
+      "f1": 0.5082111313117328,
+      "f2": 0.616903259250265,
+      "roc_auc": 0.820007183908046,
+      "pr_auc": 0.5140898077487496
+    },
+    {
+      "scenario": "Après la 1re période (G1)",
+      "accuracy": 0.8541697784416231,
+      "precision": 0.5260164440599981,
+      "recall": 0.9375,
+      "f1": 0.6702262680941796,
+      "f2": 0.8065157249054106,
+      "roc_auc": 0.9463938958551028,
+      "pr_auc": 0.7511147352878438
+    },
+    {
+      "scenario": "Après la 2e période (G1 + G2)",
+      "accuracy": 0.8644324122479463,
+      "precision": 0.547035537311539,
+      "recall": 0.925,
+      "f1": 0.6830218254724996,
+      "f2": 0.8079417455650919,
+      "roc_auc": 0.955316091954023,
+      "pr_auc": 0.7887527842171399
+    }
+  ],
+  "importance": [
+    {
+      "variable": "G1",
+      "importance": 0.32838223288923724
+    },
+    {
+      "variable": "failures",
+      "importance": 0.012146763975966573
+    },
+    {
+      "variable": "guardian",
+      "importance": 0.0026449026907001067
+    },
+    {
+      "variable": "age",
+      "importance": 0.002502693965517241
+    },
+    {
+      "variable": "Medu",
+      "importance": 0.0016491150731452451
+    },
+    {
+      "variable": "Fjob",
+      "importance": 0.0011408535788923768
+    },
+    {
+      "variable": "traveltime",
+      "importance": 0.0009948079937304145
+    },
+    {
+      "variable": "higher",
+      "importance": 0.0003045813740856896
+    },
+    {
+      "variable": "Pstatus",
+      "importance": 2.800091431556241e-05
+    },
+    {
+      "variable": "romantic",
+      "importance": -0.00015118861024034926
+    },
+    {
+      "variable": "nursery",
+      "importance": -0.00020278213166144535
+    },
+    {
+      "variable": "paid",
+      "importance": -0.00020596590909092936
+    },
+    {
+      "variable": "Walc",
+      "importance": -0.0002286605276906906
+    },
+    {
+      "variable": "freetime",
+      "importance": -0.00035209312957157785
+    },
+    {
+      "variable": "schoolsup",
+      "importance": -0.0004124216300940564
+    },
+    {
+      "variable": "internet",
+      "importance": -0.00047250522466039556
+    },
+    {
+      "variable": "activities",
+      "importance": -0.0006152037617554884
+    },
+    {
+      "variable": "address",
+      "importance": -0.0007115334378265493
+    },
+    {
+      "variable": "absences",
+      "importance": -0.0008168429989550684
+    },
+    {
+      "variable": "Mjob",
+      "importance": -0.0008208431295715857
+    },
+    {
+      "variable": "famrel",
+      "importance": -0.0008876208202716916
+    },
+    {
+      "variable": "studytime",
+      "importance": -0.0009079480146290542
+    },
+    {
+      "variable": "famsize",
+      "importance": -0.0009337447753396032
+    },
+    {
+      "variable": "reason",
+      "importance": -0.0009405205067920542
+    },
+    {
+      "variable": "goout",
+      "importance": -0.0011507314524555935
+    },
+    {
+      "variable": "famsup",
+      "importance": -0.001284205198537106
+    },
+    {
+      "variable": "sex",
+      "importance": -0.0013998824451410662
+    },
+    {
+      "variable": "health",
+      "importance": -0.0014977631922675051
+    },
+    {
+      "variable": "Dalc",
+      "importance": -0.00230293234064786
+    },
+    {
+      "variable": "Fedu",
+      "importance": -0.0029592803030303065
+    }
+  ],
+  "clustering": {
+    "k_table": [
+      {
+        "k": 2,
+        "inertie": 4191.787157170887,
+        "silhouette": 0.21902588284443317,
+        "stabilite": 0.9418205967917119
+      },
+      {
+        "k": 3,
+        "inertie": 3730.1709200422806,
+        "silhouette": 0.21702161991290753,
+        "stabilite": 0.9229185712879759
+      },
+      {
+        "k": 4,
+        "inertie": 3379.0292372337944,
+        "silhouette": 0.14443121236266857,
+        "stabilite": 0.7654559083433282
+      },
+      {
+        "k": 5,
+        "inertie": 3114.679745941671,
+        "silhouette": 0.1360734977966801,
+        "stabilite": 0.8135191865623692
+      },
+      {
+        "k": 6,
+        "inertie": 2923.3682663184363,
+        "silhouette": 0.13619225461396814,
+        "stabilite": 0.5943975378304586
+      },
+      {
+        "k": 7,
+        "inertie": 2775.924301064017,
+        "silhouette": 0.1346968812879325,
+        "stabilite": 0.6076218148697304
+      },
+      {
+        "k": 8,
+        "inertie": 2661.4448484855134,
+        "silhouette": 0.12994028357131854,
+        "stabilite": 0.5070659481224075
+      }
+    ],
+    "k": 3,
+    "k_coude": 5,
+    "profils": [
+      {
+        "nom": "Moyens, très tournés vers les sorties",
+        "G1": 10.482758620689655,
+        "failures": 0.11494252873563218,
+        "absences": 5.344827586206897,
+        "studytime": 1.6494252873563218,
+        "goout": 4.0344827586206895,
+        "freetime": 3.528735632183908,
+        "Dalc": 2.413793103448276,
+        "Walc": 3.7701149425287355,
+        "effectif": 174,
+        "taux_echec": 0.1954022988505747
+      },
+      {
+        "nom": "Réguliers et performants",
+        "G1": 12.406015037593985,
+        "failures": 0.012531328320802004,
+        "absences": 2.6240601503759398,
+        "studytime": 2.12531328320802,
+        "goout": 2.8220551378446115,
+        "freetime": 2.987468671679198,
+        "Dalc": 1.1102756892230576,
+        "Walc": 1.6466165413533835,
+        "effectif": 399,
+        "taux_echec": 0.06015037593984962
+      },
+      {
+        "nom": "En difficulté académique",
+        "G1": 8.210526315789474,
+        "failures": 1.5657894736842106,
+        "absences": 5.2368421052631575,
+        "studytime": 1.5526315789473684,
+        "goout": 3.1447368421052633,
+        "freetime": 3.3947368421052633,
+        "Dalc": 1.4736842105263157,
+        "Walc": 2.1973684210526314,
+        "effectif": 76,
+        "taux_echec": 0.5526315789473684
+      }
+    ]
+  },
+  "versions": {
+    "python": "3.13.3",
+    "scikit-learn": "1.10.0"
+  }
+}
